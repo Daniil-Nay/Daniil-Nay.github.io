@@ -10,7 +10,7 @@
         gtag('config', 'G-C1CRWDNJ1J');
     </script>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>HF. 0 papers. December 2026.</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>HF. 0 papers. December 2027.</title>
 <link rel="icon" href="favicon.svg" sizes="any" type="image/svg+xml">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&family=Tiny5&display=swap" rel="stylesheet">
@@ -851,7 +851,7 @@
     <script>
         // Language handling
         let currentLang = localStorage.getItem('selectedLang') || 'en';
-        let feedDate = {'ru': 'Декабрь 2026', 'en': 'December 2026', 'zh': '12月2026年'};
+        let feedDate = {'ru': 'Декабрь 2026', 'en': 'December 2027', 'zh': '12月2026年'};
         let feedDateNext = {'ru': '01.2027', 'en': '01/2027', 'zh': '1月2027年'};
         let feedDatePrev = {'ru': '11.2026', 'en': '11/2026', 'zh': '11月2026年'};
         let filterLabel = {'ru': 'Фильтр', 'en': 'Topics', 'zh': '主题筛选'}
@@ -1211,7 +1211,7 @@
         
         function updateTimeDiffs() {
             const timeDiff = document.getElementById('timeDiff');
-            timeDiff.innerHTML = '🔄 ' + getTimeDiff('2026-12-26 22:13',lang=currentLang);
+            timeDiff.innerHTML = '🔄 ' + getTimeDiff('2026-12-27 05:30',lang=currentLang);
         }
         function updateSortingOptions() {
             const sortingLabels = {
@@ -1268,14 +1268,14 @@
         } 
         function hideNextLink(format) {
             if (format === 'monthly') {
-                if (isCurrentMonth('2026-12-26 22:13')) {
+                if (isCurrentMonth('2026-12-27 05:30')) {
                     const element = document.getElementById('nav-next');
                     if (element) {    
                         element.style.display = 'none';
                     }
                 }
             } else {            
-                if (isToday('2026-12-26 22:13')) {
+                if (isToday('2026-12-27 05:30')) {
                     const element = document.getElementById('nav-next');
                     if (element) {    
                         element.style.display = 'none';
