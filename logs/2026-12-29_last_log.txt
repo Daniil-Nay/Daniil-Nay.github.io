@@ -1,0 +1,135 @@
+[28.12.2026 22:30] Read previous papers.
+[28.12.2026 22:30] Generating top page (month).
+[28.12.2026 22:30] Writing top page (month).
+[29.12.2026 05:57] Read previous papers.
+[29.12.2026 05:57] Get feed.
+[29.12.2026 05:57] Extract page data from URL. URL: https://huggingface.co/papers/2612.42213
+[29.12.2026 05:57] Extract page data from URL. URL: https://huggingface.co/papers/2612.27445
+[29.12.2026 05:57] Extract page data from URL. URL: https://huggingface.co/papers/2612.41890
+[29.12.2026 05:57] Extract page data from URL. URL: https://huggingface.co/papers/2612.42338
+[29.12.2026 05:57] Extract page data from URL. URL: https://huggingface.co/papers/2612.38874
+[29.12.2026 05:57] Updating GitHub stars.
+[29.12.2026 05:57] Obtaining deleted papers (sometimes HF Daily Papers move some articles from today to past days).
+[29.12.2026 05:57] Downloading and parsing papers (pdf, html). Total: 5.
+[29.12.2026 05:57] Downloading and parsing paper https://huggingface.co/papers/2612.42213.
+[29.12.2026 05:57] Downloading paper 2612.42213 from https://arxiv.org/pdf/2612.42213v1...
+[29.12.2026 05:57] Extracting affiliations from text.
+[29.12.2026 05:57] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+
+Text:"TerraWeld: Persistent 3D Worlds from Imperfect Generated Views Yuning Gong1,2,* Chenjie Cao2,* Tengfei Wang2, Yisu Zhang2 Xuhui Zuo2 Junta Wu2 Zhenwei Wang2 Yuanyuan Gao3 Yangfu Li2,5 Hao Yu2,4 Yanci Zhang1, Chunchao Guo2, 1 Sichuan University 2 Tencent 3 The Hong Kong University of Science and Technology 4 Zhejiang University 5 East China Normal University "
+[29.12.2026 05:57] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 05:57] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 05:57] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 05:58] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 05:58] Failed to download and parse paper https://huggingface.co/papers/2612.42213: Expecting value: line 1 column 1 (char 0)
+[29.12.2026 05:58] Downloading and parsing paper https://huggingface.co/papers/2612.27445.
+[29.12.2026 05:58] Downloading paper 2612.27445 from https://arxiv.org/pdf/2612.27445v2...
+[29.12.2026 05:58] Extracting affiliations from text.
+[29.12.2026 05:58] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+
+Text:"Improving Generalist Policies via Contrastive Flow at Test-Time Dwip Dalal1 Chahit Jain1 Aditya Potnis1 Paul Pamichev1 Yanlin Chen2 Svetlana Lazebnik1 Unnat Jain3 1University of Illinois Urbana-Champaign Equal contribution 2Apple Equal advising 3University of California, Irvine "
+[29.12.2026 05:58] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 05:58] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 05:58] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 05:58] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 05:59] Failed to download and parse paper https://huggingface.co/papers/2612.27445: Expecting value: line 1 column 1 (char 0)
+[29.12.2026 05:59] Downloading and parsing paper https://huggingface.co/papers/2612.41890.
+[29.12.2026 05:59] Downloading paper 2612.41890 from https://arxiv.org/pdf/2612.41890v1...
+[29.12.2026 05:59] Extracting affiliations from text.
+[29.12.2026 05:59] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+
+Text:"2026-12-29 Chronicle: Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents Yangzhuo Li1 *, Yifu Chen2 * , Shengpeng Ji2 *, Shangyue Jia3, Hongchen Pan1, Changhao Pan2, Jingyu Lu2, Tianle Liang2, Haorong Ying1, Wenrui Liu2, Fei Liu, Sitong Cheng, Liumeng Xue3, Lin Li1 and Qingyang Hong1 1Xiamen University 2Zhejiang University 3Nanjing University liyangzhuo49@gmail.com We introduce Chronicle and WavAgentBench, unified data synthesis, post-training, and evaluation framework for voice agents that coordinate real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For data construction, we build live-execution closed-loop collection pipeline that decouples offline user behavior specifications encoding task constraints, knowledge boundaries, and dependency-gated nodes from an online agentic user simulator equipped with read-only environment perception, asynchronous timing decisions, and first-person appraisal to generate real-time spoken instructions in live sandboxes, while further exploring node-free simulated back-brain for low-resource training. We also explore multi-stage post-training pipeline spanning mixed SFT and online RL, combining Predicate Graph process rewards with Sibling Branching counterfactual replay to address sparse terminal credit assignment, node-criticality differentiation, and fatal delegation error attribution across heterogeneous harnesses. Post-trained models substantially outperform their base models and match frontier closed-source realtime voice models on WavAgentBench while preserving foundational spoken and full-duple"
+[29.12.2026 05:59] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 05:59] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 05:59] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 05:59] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 05:59] Failed to download and parse paper https://huggingface.co/papers/2612.41890: Expecting value: line 1 column 1 (char 0)
+[29.12.2026 05:59] Downloading and parsing paper https://huggingface.co/papers/2612.42338.
+[29.12.2026 05:59] Downloading paper 2612.42338 from https://arxiv.org/pdf/2612.42338v1...
+[29.12.2026 05:59] Extracting affiliations from text.
+[29.12.2026 05:59] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+
+Text:"Code2World2Action: Code-Guided World Action Models Wenrui Bao1, Xinxin Liu1, Bin Ren2, Yunhao Ge3, Yuzhang Shang1 1University of Central Florida 2EPFL 3Dream Labs "
+[29.12.2026 05:59] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 05:59] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 05:59] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:00] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:00] Failed to download and parse paper https://huggingface.co/papers/2612.42338: Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:00] Downloading and parsing paper https://huggingface.co/papers/2612.38874.
+[29.12.2026 06:01] Downloading paper 2612.38874 from https://arxiv.org/pdf/2612.38874v2...
+[29.12.2026 06:01] Extracting affiliations from text.
+[29.12.2026 06:01] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+
+Text:"Prabal Gupta Ram Ji Enterprises Inc. github.com/prabal-rje/cipher-lab-solver (cid:128) prabal.ca/cipher-lab "
+[29.12.2026 06:01] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:01] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:01] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:01] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:01] Failed to download and parse paper https://huggingface.co/papers/2612.38874: Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:01] Enriching papers with extra data.
+[29.12.2026 06:01] ********************************************************************************
+[29.12.2026 06:01] Abstract 0. Abstract  World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geome...
+[29.12.2026 06:01] ********************************************************************************
+[29.12.2026 06:01] Abstract 1. Abstract ContrastFlow, a training-free test-time method, improves robot action generation by masking attended visual tokens and amplifying contrast in velocity predictions during flow integration, enhancing multiple vision-language-action and world action models on out-of-distribution and real-world...
+[29.12.2026 06:01] ********************************************************************************
+[29.12.2026 06:01] Abstract 2. Abstract  We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn...
+[29.12.2026 06:01] ********************************************************************************
+[29.12.2026 06:01] Abstract 3. Abstract A coding agent builds a physics-based simulated twin of a scene, verifies a programmatic plan, and renders a twin video that a world action model follows in closed loop, enabling robot manipulation of unseen tasks and layouts without new human videos.  Generated by deepseek-ai/DeepSeek-V4.1...
+[29.12.2026 06:01] ********************************************************************************
+[29.12.2026 06:01] Abstract 4. Abstract  Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher elements. It gets harder when one cipher element can stand for more than on...
+[29.12.2026 06:01] Read previous papers.
+[29.12.2026 06:01] Generating reviews via LLM API.
+[29.12.2026 06:01] Querying the API.
+[29.12.2026 06:01] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+
+Abstract  World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored feed-forward Gaussian predictor (TerraInit) then initializes scene attributes to improve rendering at novel viewpoints while preserving the recovered geometry. For scene refinement, our location-wise scene-welding strategy (3D Spot-Welding) samples scene locations one at a time. At each location, we render directional views spanning the surroundings and restore them with a single-step, reference-conditioned diffusion transformer (TerraFix). We keep the restored targets fixed and perform multiple Gaussian updates to consolidate local texture details before moving on. Experiments on 50 scenes show higher mean visual-quality and aesthetic scores and lower mean tracking and flow-cycle errors than the compared reconstruction baselines. Ablation studies support the roles of depth alignment and learned initialization, while target reuse reduces restoration calls relative to per-step refresh. Project page: https://ealicesora.github.io/TerraWeld/
+[29.12.2026 06:01] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:01] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:02] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:02] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:02] Error getting data: Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:02] Querying the API.
+[29.12.2026 06:02] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+
+Abstract ContrastFlow, a training-free test-time method, improves robot action generation by masking attended visual tokens and amplifying contrast in velocity predictions during flow integration, enhancing multiple vision-language-action and world action models on out-of-distribution and real-world manipulation tasks.  Generated by deepseek-ai/DeepSeek-V4.1-Flash Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such a policy already localizes the action-relevant visual regions in its text-to-vision attention, yet the generated actions remain under-conditioned on those regions. To ground the actions in these regions, we propose ContrastFlow, a test-time method that needs no additional training and no auxiliary models. ContrastFlow masks the attended visual tokens to obtain a negative reference from the policy itself, and amplifies the contrast between the velocity predictions with and without those tokens during flow integration. We show that ContrastFlow substantially improves the vision-language-action model π_{0.5} and the world action model Cosmos3 on the out-of-distribution tests of LIBERO-PRO and the 120 tasks of RoboLab in simulation. In real-world evaluations across four fine-grained manipulation tasks, our method improves the performance of five models (π_{0.5}, MolmoAct2, Anchor-Align, Cosmos3-Edge, and Qwen-GR00T) spanning three architectures while incurring minimal inference overhead. We further show, through a detailed analysis, that ContrastFlow shifts action plans toward the target and reduces their variance by about half. Project Page: contrastflow.github.io
+[29.12.2026 06:02] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:02] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:02] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:02] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:02] Error getting data: Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:02] Querying the API.
+[29.12.2026 06:02] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+
+Abstract  We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For data construction, we build a live-execution closed-loop collection pipeline that decouples offline user behavior specifications encoding task constraints, knowledge boundaries, and dependency-gated nodes from an online agentic user simulator equipped with read-only environment perception, asynchronous timing decisions, and first-person appraisal to generate real-time spoken instructions in live sandboxes, while further exploring a node-free simulated back-brain for low-resource training. We also explore a multi-stage post-training pipeline spanning mixed SFT and online RL, combining Predicate Graph process rewards with Sibling Branching counterfactual replay to address sparse terminal credit assignment, node-criticality differentiation, and fatal delegation error attribution across heterogeneous harnesses. Post-trained models substantially outperform their base models and match frontier closed-source realtime voice models on WavAgentBench while preserving foundational spoken and full-duplex capabilities. Finally, we conduct systematic attribution analyses over trajectory synthesis paradigms, role pools, SFT data composition, harness protocols, and RL mechanisms, and open-source the complete framework, benchmark, data, and model weights.
+[29.12.2026 06:02] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:02] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:03] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:03] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:03] Error getting data: Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:03] Querying the API.
+[29.12.2026 06:03] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+
+Abstract A coding agent builds a physics-based simulated twin of a scene, verifies a programmatic plan, and renders a twin video that a world action model follows in closed loop, enabling robot manipulation of unseen tasks and layouts without new human videos.  Generated by deepseek-ai/DeepSeek-V4.1-Flash World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot's actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the shown motion to the robot's embodiment and current scene. We instead follow a Code2World2Action pipeline, in which a coding agent solves the task in code and in a simulated world before the robot acts. This brings test-time reasoning and physics-based verification to the WAM. Our method, Coding-WAM, builds a physics twin of the current scene from a single RGB-D image. The agent translates the instruction into a program and revises it in the twin until the simulated robot completes the task. We render the successful rollout from the robot's viewpoint as a twin video, which the WAM follows in closed loop using live observations. The twin video thus carries a plan tested in code to the WAM's learned control, so the same policy handles unseen tasks and layouts without new human videos. Across seven unseen RoboTwin 2.0 tasks, the same WAM achieves a mean success rate of 61.6% with twin videos and 54.6% with human videos when fine-tuned on the same robot episodes. On a real robot, Coding-WAM places a previously unseen can at the specified target in 24 of 30 trials across novel layouts.
+[29.12.2026 06:03] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:03] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:03] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:03] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:03] Error getting data: Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:03] Querying the API.
+[29.12.2026 06:03] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+
+Abstract  Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher elements. It gets harder when one cipher element can stand for more than one letter, several cipher elements can stand for the same letters (homophones), and others stand for no letters at all (nulls and word breaks). Existing tools generally expect segmented ciphertext. We present an unsupervised method based on regularized expectation-maximization (EM) that infers the boundaries and the key jointly, using only the ciphertext and a general reference corpus in the candidate language. On seven unsegmented historical ciphers with known ground truth, our method on average outperforms the existing methods we test. When the ciphertext is segmented and each cipher element stands for just one letter, existing tools can still lead. On a previously undeciphered letter of Cosimo I de' Medici without a surviving key, our method recovers readable Italian that matches historical accounts. We also release a web interface and plan to release an open-source library.
+[29.12.2026 06:03] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:03] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:04] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:04] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:04] Error getting data: Expecting value: line 1 column 1 (char 0)
+[29.12.2026 06:04] Renaming data file.
+[29.12.2026 06:04] Renaming previous data. hf_papers.json to ./d/2026-12-29.json
+[29.12.2026 06:04] Saving new data file.
+[29.12.2026 06:04] Generating page.
+[29.12.2026 06:04] Renaming previous page.
+[29.12.2026 06:04] Renaming previous data. index.html to ./d/2026-12-29.html
+[29.12.2026 06:04] Writing result.
+[29.12.2026 06:04] Renaming log file.
+[29.12.2026 06:04] Renaming previous data. log.txt to ./logs/2026-12-29_last_log.txt
