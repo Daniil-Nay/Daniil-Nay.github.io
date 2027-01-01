@@ -1,320 +1,458 @@
-[01.01.2027 05:33] Read previous papers.
-[01.01.2027 05:33] Generating top page (month).
-[01.01.2027 05:33] Writing top page (month).
-[01.01.2027 14:31] Read previous papers.
-[01.01.2027 14:31] Get feed.
-[01.01.2027 14:31] Extract page data from URL. URL: https://huggingface.co/papers/2612.51192
-[01.01.2027 14:31] Extract page data from URL. URL: https://huggingface.co/papers/2612.44359
-[01.01.2027 14:31] Extract page data from URL. URL: https://huggingface.co/papers/2612.47935
-[01.01.2027 14:31] Extract page data from URL. URL: https://huggingface.co/papers/2612.49296
-[01.01.2027 14:31] Extract page data from URL. URL: https://huggingface.co/papers/2612.48314
-[01.01.2027 14:31] Extract page data from URL. URL: https://huggingface.co/papers/2612.51119
-[01.01.2027 14:31] Extract page data from URL. URL: https://huggingface.co/papers/2612.43762
-[01.01.2027 14:31] Extract page data from URL. URL: https://huggingface.co/papers/2612.47860
-[01.01.2027 14:31] Extract page data from URL. URL: https://huggingface.co/papers/2612.50249
-[01.01.2027 14:31] Extract page data from URL. URL: https://huggingface.co/papers/2612.47348
-[01.01.2027 14:31] Extract page data from URL. URL: https://huggingface.co/papers/2609.37656
-[01.01.2027 14:31] Extract page data from URL. URL: https://huggingface.co/papers/2612.49350
-[01.01.2027 14:31] Extract page data from URL. URL: https://huggingface.co/papers/2612.49429
-[01.01.2027 14:31] Updating GitHub stars.
-[01.01.2027 14:31] Obtaining deleted papers (sometimes HF Daily Papers move some articles from today to past days).
-[01.01.2027 14:31] No deleted papers detected.
-[01.01.2027 14:31] Downloading and parsing papers (pdf, html). Total: 13.
-[01.01.2027 14:31] Downloading and parsing paper https://huggingface.co/papers/2612.51192.
-[01.01.2027 14:31] Downloading paper 2612.51192 from https://arxiv.org/pdf/2612.51192v1...
-[01.01.2027 14:31] Extracting affiliations from text.
-[01.01.2027 14:31] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+[01.01.2027 14:45] Read previous papers.
+[01.01.2027 14:45] Generating top page (month).
+[01.01.2027 14:45] Writing top page (month).
+[01.01.2027 21:35] Read previous papers.
+[01.01.2027 21:35] Get feed.
+[01.01.2027 21:35] Extract page data from URL. URL: https://huggingface.co/papers/2612.51192
+[01.01.2027 21:35] Extract page data from URL. URL: https://huggingface.co/papers/2612.44359
+[01.01.2027 21:35] Extract page data from URL. URL: https://huggingface.co/papers/2612.47935
+[01.01.2027 21:35] Extract page data from URL. URL: https://huggingface.co/papers/2612.39189
+[01.01.2027 21:35] Extract page data from URL. URL: https://huggingface.co/papers/2612.49296
+[01.01.2027 21:35] Extract page data from URL. URL: https://huggingface.co/papers/2612.48314
+[01.01.2027 21:35] Extract page data from URL. URL: https://huggingface.co/papers/2612.49973
+[01.01.2027 21:35] Extract page data from URL. URL: https://huggingface.co/papers/2612.51119
+[01.01.2027 21:35] Extract page data from URL. URL: https://huggingface.co/papers/2612.47860
+[01.01.2027 21:35] Extract page data from URL. URL: https://huggingface.co/papers/2612.47348
+[01.01.2027 21:35] Extract page data from URL. URL: https://huggingface.co/papers/2612.43762
+[01.01.2027 21:35] Extract page data from URL. URL: https://huggingface.co/papers/2612.51060
+[01.01.2027 21:35] Extract page data from URL. URL: https://huggingface.co/papers/2612.50249
+[01.01.2027 21:35] Extract page data from URL. URL: https://huggingface.co/papers/2609.37656
+[01.01.2027 21:35] Extract page data from URL. URL: https://huggingface.co/papers/2612.48539
+[01.01.2027 21:35] Extract page data from URL. URL: https://huggingface.co/papers/2612.49350
+[01.01.2027 21:35] Extract page data from URL. URL: https://huggingface.co/papers/2612.49429
+[01.01.2027 21:35] Extract page data from URL. URL: https://huggingface.co/papers/2612.41929
+[01.01.2027 21:35] Extract page data from URL. URL: https://huggingface.co/papers/2612.48018
+[01.01.2027 21:35] Updating GitHub stars.
+[01.01.2027 21:35] Obtaining deleted papers (sometimes HF Daily Papers move some articles from today to past days).
+[01.01.2027 21:35] No deleted papers detected.
+[01.01.2027 21:35] Downloading and parsing papers (pdf, html). Total: 19.
+[01.01.2027 21:35] Downloading and parsing paper https://huggingface.co/papers/2612.51192.
+[01.01.2027 21:35] Downloading paper 2612.51192 from https://arxiv.org/pdf/2612.51192v1...
+[01.01.2027 21:35] Extracting affiliations from text.
+[01.01.2027 21:35] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
 
 Text:"DREAMONE: Video-Only Dreaming Enables Self-Improving Unified World-Action Models Junyu Zhang1* Mingtong Zhang2* Runpei Dong3,4* Xialin He3,4 Edison Zhu2 Yuchen Zhou1 Saurabh Gupta4 C. Karen Liu3,5 Dhruv Shah2 Huan Zhang4 Jiayuan Mao1,3 1University of Pennsylvania 2Princeton University 3Amazon FAR 4University of Illinois Urbana-Champaign 5Stanford University https://projects.thelabone.org/dreamone/ Figure 1. DREAMONE expands robotic task coverage through video-only dreaming and finetuning. DREAMONE generates and selects successful video predictions for unseen tasks even when the base policy fails. It then performs video-only finetuning of the model at test time, enabling the updated policy to succeed on previously failed tasks and generalize to additional unseen tasks. "
-[01.01.2027 14:31] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:31] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:31] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:31] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:31] Failed to download and parse paper https://huggingface.co/papers/2612.51192: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:31] Downloading and parsing paper https://huggingface.co/papers/2612.44359.
-[01.01.2027 14:31] Downloading paper 2612.44359 from https://arxiv.org/pdf/2612.44359v2...
-[01.01.2027 14:31] Extracting affiliations from text.
-[01.01.2027 14:31] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+[01.01.2027 21:35] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:35] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:36] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:36] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:36] Failed to download and parse paper https://huggingface.co/papers/2612.51192: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:36] Downloading and parsing paper https://huggingface.co/papers/2612.44359.
+[01.01.2027 21:36] Downloading paper 2612.44359 from https://arxiv.org/pdf/2612.44359v2...
+[01.01.2027 21:36] Extracting affiliations from text.
+[01.01.2027 21:36] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
 
 Text:"2026-12-28 Xuanwang Zhang1,2,*, Yuteng Han1,2,*, Xinyu Liu1,2,*, Junze Zhu1,2, Kaiyuan Peng1,2, Yumeng Zhang1,2 Kunze Meng1,2, Yanquan Chen1,2, Mingyu Pei1,2, Zheng Ma3, Lewei Lu3, Zhen Wu1,2,, Xinyu Dai1,2 1National Key Laboratory for Novel Software Technology, Nanjing University, China 2School of Artificial Intelligence, Nanjing University, China 3SenseTime *Equal contribution wuz@nju.edu.cn Corresponding author zhangxuanwang@smail.nju.edu.cn Code https://github.com/NJUNLP/webProgramBench Leaderboard https://webprogrambench.com/ Abstract Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for shortcut solutions that pass evaluation. To address these limitations, we introduce webProgramBench, the first execution-based benchmark for evaluating whether LLMs can reconstruct real-world live applications from scratch through black-box interaction. webProgramBench requires agents to actively explore live reference application and reconstruct its behavior in deployable implementation, without access to its source code. To evaluate task performance, we introduce novel crosslayer protocol that jointly verifies interface, service, and persistence behavior, preventing frontend-only mocks from passing. The benchmark comprises 40 real-world applications spanning six domains, with reference implementations totaling 18,510,582 lines of code. To scale this evaluation, our fully automated pipeline generates 14,302 verified executable tests with 526,229 assertions. Our experiments across five leading LLMs show that frontier LLMs remain far from com"
-[01.01.2027 14:31] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:31] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:32] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:32] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:32] Failed to download and parse paper https://huggingface.co/papers/2612.44359: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:32] Downloading and parsing paper https://huggingface.co/papers/2612.47935.
-[01.01.2027 14:32] Downloading paper 2612.47935 from https://arxiv.org/pdf/2612.47935v1...
-[01.01.2027 14:32] Extracting affiliations from text.
-[01.01.2027 14:32] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+[01.01.2027 21:36] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:36] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:36] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:36] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:37] Failed to download and parse paper https://huggingface.co/papers/2612.44359: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:37] Downloading and parsing paper https://huggingface.co/papers/2612.47935.
+[01.01.2027 21:37] Downloading paper 2612.47935 from https://arxiv.org/pdf/2612.47935v1...
+[01.01.2027 21:37] Extracting affiliations from text.
+[01.01.2027 21:37] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
 
 Text:"Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies Weifeng Lin1 Xuecheng Wu1 Yuning Zhang1 Yufei Liu2 Hao Li1 Huangxuan Lin1 Xuanyao Tian4 Yitao Huang4 Jianbo Liu4 Xiaogang Wang1 Hongsheng Li1 (cid:66) Siyuan Huang4 Ruiqi Yan2 Chaojun Ni3 Haotian Hou1 Ganlong Zhao1 1MMLab, CUHK 2Shanghai Jiao Tong University 3Peking University 4ACE Inc. Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling large VLM at every control step is slow and costly. Pairing frontier VLM (System 2) with fast action policy (System 1) promises lower runtime and cost, yet existing hierarchical RUAs still face instruction mismatch, frequent and costly VLM verification, and poor failure recovery in novel scenes. To address these issues, we present Reflex-RUA, an efficient hierarchical RUA built on three core designs. First, fastslow mixture-of-policies routes routine manipulation to ReflexWAM, world-action model trained on 1.56M fine-grained subtasks, and switches to slow VLM-driven 3D-grounded branch for error recovery, stalls, and precision-critical steps. Second, learnable wrapper of two lightweight VLMs reduces VLM overhead during execution: an advisor supplies in-distribution subtask phrasing to prevent costly retries, while fast judge monitors execution on the fly and wakes System 2 only when needed. Third, offline recursive co-evolution improves the system iteratively: an external agent diagnoses failures to refine harness strategies and its own diagnosis process, while data flywheels retrain both wrapper models from closed-loop rollouts. Our framework offers two modes: in Reflex-RUA-Turbo, System 2 decides when to use each branch for peak accuracy, whereas Reflex-RUA-Flash defaults to the fast branch and turns to the slow branch only upon execution errors, failures, or stalls. On RoboDojo, Reflex-RUA-Turbo achieves 80.1% success and an 83.5 progre"
-[01.01.2027 14:32] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:32] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:32] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:32] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:32] Failed to download and parse paper https://huggingface.co/papers/2612.47935: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:32] Downloading and parsing paper https://huggingface.co/papers/2612.49296.
-[01.01.2027 14:32] Downloading paper 2612.49296 from https://arxiv.org/pdf/2612.49296v1...
-[01.01.2027 14:32] Extracting affiliations from text.
-[01.01.2027 14:32] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+[01.01.2027 21:37] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:37] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:37] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:37] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:37] Failed to download and parse paper https://huggingface.co/papers/2612.47935: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:37] Downloading and parsing paper https://huggingface.co/papers/2612.39189.
+[01.01.2027 21:37] Downloading paper 2612.39189 from https://arxiv.org/pdf/2612.39189v1...
+[01.01.2027 21:37] Extracting affiliations from text.
+[01.01.2027 21:37] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+
+Text:"MetaEnv: Learning to Build an Agent-Native World Zihao Li, Sirui Chen, Xuying Ning, Tianxin Wei, Xiyuan Yang, Jingrui He University of Illinois Urbana-Champaign While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraints of AI agents. As an initial step toward realizing this paradigm in existing human-oriented environments, we introduce MetaEnv, an experience-guided framework that uses shared human-centered conventions to motivate experience transfer across environments. MetaEnv draws on adaptation experience at two complementary levels: it distills general principles reflecting differences between agents and humans in their capabilities and constraints, and retrieves environment-specific experiences based on similarity to the target environment, combining experience with local exploration to construct environment-specific adapters. Theoretically, we analyze the gain from experience transfer and the expressiveness of MetaEnv adapters. We evaluate MetaEnv across diverse set of benchmarks spanning various real-world scenarios. Compared with range of baselines, MetaEnv consistently achieves state-of-the-art performance. # zihaoli5@illinois.edu, jingrui@illinois.edu github.com/Violet24K/MetaEnv 1. Introduction LLM-powered AI agents operate in digital world built around human ways of perceiving information and taking action [1, 2, 3]. Much of current research focuses on improving agents own capabilities to handle increasingly complex environments [4, 5, 6, 7]. Yet what an intelligent agent can accomplish also depends on the world in which it acts. Humans and AI agents differ fundamentally in their capabilities and con"
+[01.01.2027 21:37] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:37] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:37] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:38] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:38] Failed to download and parse paper https://huggingface.co/papers/2612.39189: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:38] Downloading and parsing paper https://huggingface.co/papers/2612.49296.
+[01.01.2027 21:38] Downloading paper 2612.49296 from https://arxiv.org/pdf/2612.49296v1...
+[01.01.2027 21:38] Extracting affiliations from text.
+[01.01.2027 21:38] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
 
 Text:"Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation Zanwei Zhou1,*, Yizhen Zhang2,*, Xijun Wang2, Xiaobo Shu2, Ziheng Chen2, Yuchi Xu2, Wenbo Su2, Wei Shen1,, Bo Zheng2 1Shanghai Jiao Tong University 2Alibaba ATH *Equal contribution Corresponding Author # SJTU19zzw@sjtu.edu.cn https://github.com/Zanue/Dropout-Forcing "
-[01.01.2027 14:32] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:33] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:33] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:33] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:33] Failed to download and parse paper https://huggingface.co/papers/2612.49296: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:33] Downloading and parsing paper https://huggingface.co/papers/2612.48314.
-[01.01.2027 14:33] Downloading paper 2612.48314 from https://arxiv.org/pdf/2612.48314v1...
-[01.01.2027 14:33] Extracting affiliations from text.
-[01.01.2027 14:33] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+[01.01.2027 21:38] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:38] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:38] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:38] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:38] Failed to download and parse paper https://huggingface.co/papers/2612.49296: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:38] Downloading and parsing paper https://huggingface.co/papers/2612.48314.
+[01.01.2027 21:38] Downloading paper 2612.48314 from https://arxiv.org/pdf/2612.48314v1...
+[01.01.2027 21:38] Extracting affiliations from text.
+[01.01.2027 21:38] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
 
 Text:"Compiling Omni-Modality via Unified Programmatic Representation Yanlin Li 1 Hongzhan Lin 1 Meng Luo 1 Mong-Li Lee 1 Wynne Hsu "
-[01.01.2027 14:33] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:33] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:33] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:33] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:34] Failed to download and parse paper https://huggingface.co/papers/2612.48314: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:34] Downloading and parsing paper https://huggingface.co/papers/2612.51119.
-[01.01.2027 14:34] Downloading paper 2612.51119 from https://arxiv.org/pdf/2612.51119v1...
-[01.01.2027 14:34] Extracting affiliations from text.
-[01.01.2027 14:34] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+[01.01.2027 21:38] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:38] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:39] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:39] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:39] Failed to download and parse paper https://huggingface.co/papers/2612.48314: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:39] Downloading and parsing paper https://huggingface.co/papers/2612.49973.
+[01.01.2027 21:39] Downloading paper 2612.49973 from https://arxiv.org/pdf/2612.49973v1...
+[01.01.2027 21:39] Extracting affiliations from text.
+[01.01.2027 21:39] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+
+Text:"ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design Yilun Zhao Zhejiang University Tongji University Yale University Data & Models Code "
+[01.01.2027 21:39] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:39] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:39] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:39] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:39] Failed to download and parse paper https://huggingface.co/papers/2612.49973: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:39] Downloading and parsing paper https://huggingface.co/papers/2612.51119.
+[01.01.2027 21:39] Downloading paper 2612.51119 from https://arxiv.org/pdf/2612.51119v1...
+[01.01.2027 21:40] Extracting affiliations from text.
+[01.01.2027 21:40] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
 
 Text:"It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers Zengyi Wo 1 2 Yukang Cao 2 Shiyu Zhang 1 Zeyu Lou 1 2 Chengjing Yuan 2 Wende Tan 3 ZY Cui 1 Jingkang Yang 2 Shiqi Yang 2 Liang Wang 4 Chenyang Si 1 2 1 Nanjing University 2 Action Intelligence 3 Imperial College London 4 Institute of Automation, Chinese Academy of Sciences zengyiwo@gmail.com chenyang.si@nju.edu.cn Project website: https://wozengyi.github.io/RoboITT/ Figure 1. Learning to prevent and recover. Success across five physical tasks rises from 14% to 67% and then 84%. The camera views and peg trajectories illustrate the two takeover timings using separate trials. "
-[01.01.2027 14:34] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:34] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:34] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:34] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:34] Failed to download and parse paper https://huggingface.co/papers/2612.51119: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:34] Downloading and parsing paper https://huggingface.co/papers/2612.43762.
-[01.01.2027 14:34] Downloading paper 2612.43762 from https://arxiv.org/pdf/2612.43762v1...
-[01.01.2027 14:34] Extracting affiliations from text.
-[01.01.2027 14:34] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
-
-Text:"Dingcheng Duan Yilin Xia UC San Diego University of Toyama Haoyang Liu Nuno Vasconcelos University of Illinois Urbana-Champaign University of California, Santa Barbara {yijiangli, nuno}@ucsd.edu, hl57@illinois.edu "
-[01.01.2027 14:34] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:34] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:34] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:34] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:35] Failed to download and parse paper https://huggingface.co/papers/2612.43762: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:35] Downloading and parsing paper https://huggingface.co/papers/2612.47860.
-[01.01.2027 14:35] Downloading paper 2612.47860 from https://arxiv.org/pdf/2612.47860v1...
-[01.01.2027 14:35] Extracting affiliations from text.
-[01.01.2027 14:35] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+[01.01.2027 21:40] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:40] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:40] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:40] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:40] Failed to download and parse paper https://huggingface.co/papers/2612.51119: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:40] Downloading and parsing paper https://huggingface.co/papers/2612.47860.
+[01.01.2027 21:40] Downloading paper 2612.47860 from https://arxiv.org/pdf/2612.47860v1...
+[01.01.2027 21:40] Extracting affiliations from text.
+[01.01.2027 21:40] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
 
 Text:"Published as conference paper at ICLR 2027 HIBLOCK: LEARNING HIERARCHICAL BLOCK-SIZE POLICY FOR CROSS-DOMAIN GENERALISATION IN DIFFUSION LARGE LANGUAGE MODELS Yan Jiang, Yanran Tang, Ruihong Qiu, Zi Huang The University of Queensland, Australia yan.jiang@uq.edu.au "
-[01.01.2027 14:35] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:35] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:35] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:35] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:35] Failed to download and parse paper https://huggingface.co/papers/2612.47860: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:35] Downloading and parsing paper https://huggingface.co/papers/2612.50249.
-[01.01.2027 14:35] Downloading paper 2612.50249 from https://arxiv.org/pdf/2612.50249v1...
-[01.01.2027 14:35] Extracting affiliations from text.
-[01.01.2027 14:35] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
-
-Text:"The Return of Classical Operators: Medical Image Segmentation in the LLM Era Qing Xu1, Zhen Chen1, 1Department of Data Science and Artificial Intelligence, The Hong Kong Polytechnic University, Hong Kong SAR Corresponding author Deep neural networks have dominated medical image segmentation for decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorithms from classical operators. Our contributions are threefold. (1) Segmentation as Algorithm Search: We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions, and adjusts boundaries with classical operators. (2) LLM-Guided Refinement: We design an iterative process that locates which of these three stages fails, and guides the LLM to revise its operators and formulas, while the coefficients are fitted by numerical optimization. (3) Complexity-Regularized Selection: We introduce an objective that balances accuracy against algorithm complexity, measured by the magnitude of its coefficients, and suppresses the formula terms whose accuracy gain cannot outweigh the complexity they add. At inference, the resulting algorithms require neither neural networks nor LLM calls. Remarkably, ReClassic matches or exceeds seven deep networks in Dice on ultrasound, microscopy, and laparoscopic images, while running at 15 to 32 ms per image on single CPU thread. With one to five annotated images, it surpasses all seven networks on every dataset, and achieves the highest average Dice among all methods. These results suggest that, in t"
-[01.01.2027 14:35] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:35] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:35] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:36] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:36] Failed to download and parse paper https://huggingface.co/papers/2612.50249: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:36] Downloading and parsing paper https://huggingface.co/papers/2612.47348.
-[01.01.2027 14:36] Downloading paper 2612.47348 from https://arxiv.org/pdf/2612.47348v1...
-[01.01.2027 14:36] Extracting affiliations from text.
-[01.01.2027 14:36] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+[01.01.2027 21:40] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:40] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:40] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:40] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:41] Failed to download and parse paper https://huggingface.co/papers/2612.47860: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:41] Downloading and parsing paper https://huggingface.co/papers/2612.47348.
+[01.01.2027 21:41] Downloading paper 2612.47348 from https://arxiv.org/pdf/2612.47348v1...
+[01.01.2027 21:41] Extracting affiliations from text.
+[01.01.2027 21:41] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
 
 Text:"CAUSALMIX: Benchmarking Hybrid Causal Discovery with Language Models Hari Sundaram Siebel School of Computing and Data Science University of Illinois Urbana-Champaign {yuenc2, hs1, hanzhao}@illinois.edu "
-[01.01.2027 14:36] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:36] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:36] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:36] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:36] Failed to download and parse paper https://huggingface.co/papers/2612.47348: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:36] Downloading and parsing paper https://huggingface.co/papers/2609.37656.
-[01.01.2027 14:36] Downloading paper 2609.37656 from https://arxiv.org/pdf/2609.37656v2...
-[01.01.2027 14:36] Extracting affiliations from text.
-[01.01.2027 14:36] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+[01.01.2027 21:41] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:41] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:41] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:41] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:41] Failed to download and parse paper https://huggingface.co/papers/2612.47348: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:41] Downloading and parsing paper https://huggingface.co/papers/2612.43762.
+[01.01.2027 21:41] Downloading paper 2612.43762 from https://arxiv.org/pdf/2612.43762v1...
+[01.01.2027 21:41] Extracting affiliations from text.
+[01.01.2027 21:41] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+
+Text:"Dingcheng Duan Yilin Xia UC San Diego University of Toyama Haoyang Liu Nuno Vasconcelos University of Illinois Urbana-Champaign University of California, Santa Barbara {yijiangli, nuno}@ucsd.edu, hl57@illinois.edu "
+[01.01.2027 21:41] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:41] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:41] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:42] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:42] Failed to download and parse paper https://huggingface.co/papers/2612.43762: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:42] Downloading and parsing paper https://huggingface.co/papers/2612.51060.
+[01.01.2027 21:42] Downloading paper 2612.51060 from https://arxiv.org/pdf/2612.51060v1...
+[01.01.2027 21:42] Extracting affiliations from text.
+[01.01.2027 21:42] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+
+Text:"ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Eyüpcan Çelik*, Mehmet Kemal Güllü Department of Electrical and Electronics Engineering, İzmir Bakırçay University, İzmir, Türkiye eyupcancelik20@gmail.com, kemal.gullu@bakircay.edu.tr *Corresponding author Abstract The growing concerns regarding data privacy have propelled Federated Learning (FL) as leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT). Building upon the AVmixup algorithm, the proposed ARM-FAT method integrates clean data representation loss and robustness representation loss with an AVmixup loss term that is dynamically scaled by an adaptive coefficient based on cosine similarity. To validate its efficacy, ARM-FAT is extensively evaluated against state-of-the-art adversarial training methods across multiple datasets (MNIST, Fashion-MNIST, CIFAR-10, CIFAR-100), various deep learning architectures, diverse aggregation algorithms (FedAvg, FedProx), and varying client densities under both IID and non-IID settings. The experimental results demonstrate that ARM-FAT systematically outperforms or remains highly competitive with existing defense baselines against wide spectrum of adversarial attacks. Ultimately, ARM-FAT presents highly scalable and robust defense framework, ensuring the reliability of FL systems in real-world scenarios. The official implementation of ARM-FAT is available at https://github.com/Skyress1/ARM-FAT. Keywords: Federated Adversarial Training; Federated Learning; Adversarial Attacks; Adversarial Training 1. Introduction In recent years, the rapid advances in the field of artificial intelligence have opened new horiz"
+[01.01.2027 21:42] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:42] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:42] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:42] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:42] Failed to download and parse paper https://huggingface.co/papers/2612.51060: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:42] Downloading and parsing paper https://huggingface.co/papers/2612.50249.
+[01.01.2027 21:42] Downloading paper 2612.50249 from https://arxiv.org/pdf/2612.50249v1...
+[01.01.2027 21:42] Extracting affiliations from text.
+[01.01.2027 21:42] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+
+Text:"The Return of Classical Operators: Medical Image Segmentation in the LLM Era Qing Xu1, Zhen Chen1, 1Department of Data Science and Artificial Intelligence, The Hong Kong Polytechnic University, Hong Kong SAR Corresponding author Deep neural networks have dominated medical image segmentation for decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorithms from classical operators. Our contributions are threefold. (1) Segmentation as Algorithm Search: We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions, and adjusts boundaries with classical operators. (2) LLM-Guided Refinement: We design an iterative process that locates which of these three stages fails, and guides the LLM to revise its operators and formulas, while the coefficients are fitted by numerical optimization. (3) Complexity-Regularized Selection: We introduce an objective that balances accuracy against algorithm complexity, measured by the magnitude of its coefficients, and suppresses the formula terms whose accuracy gain cannot outweigh the complexity they add. At inference, the resulting algorithms require neither neural networks nor LLM calls. Remarkably, ReClassic matches or exceeds seven deep networks in Dice on ultrasound, microscopy, and laparoscopic images, while running at 15 to 32 ms per image on single CPU thread. With one to five annotated images, it surpasses all seven networks on every dataset, and achieves the highest average Dice among all methods. These results suggest that, in t"
+[01.01.2027 21:42] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:42] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:43] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:43] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:43] Failed to download and parse paper https://huggingface.co/papers/2612.50249: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:43] Downloading and parsing paper https://huggingface.co/papers/2609.37656.
+[01.01.2027 21:43] Downloading paper 2609.37656 from https://arxiv.org/pdf/2609.37656v2...
+[01.01.2027 21:43] Extracting affiliations from text.
+[01.01.2027 21:43] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
 
 Text:"Published as conference paper at ICLR 2027 TRACING THE EVIDENCE: FAITHFUL TOKEN ATTRIBUTION THROUGH VISION-LANGUAGE REASONING Bowen Yuan, Danny Wang, Ruihong Qiu, Zijian Wang, Zi Huang The University of Queensland {bowen.yuan,danny.wang,r.qiu,zijian.wang,helen.huang}@uq.edu.au ABSTRACT Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribution explains an LVLMs response by assigning scores that rank image and prompt tokens by how much the model relies on them, such that removing higher-ranked tokens causes the likelihood of the generated response to drop more rapidly. However, existing token-attribution methods have been developed mainly for text-based language models, and our empirical study reveals two challenges when complex multimodal sources are involved. First, the joint image-text attribution can underrepresent visual evidence relative to text, obscuring the image regions supporting the response. Second, visual evidence may influence the generated response through multiple intermediate reasoning paths, while existing methods trace only limited subset of these paths, causing important visual contributions to be underestimated. Motivated by these insights, we introduce VTRACE, multimodal token-attribution framework that traces input contributions through intermediate reasoning and calibrates attribution scores across modalities. VTRACE constructs pairwise attributions that highlight token-specific contributions and aggregates all forward attribution paths in closed form to account for both direct and indirect contributions. Cross-modal calibration then rescales image and text attribution scores using modality contributions estimated from response-likelihood changes, enabling unified ranking of input tokens. Evaluations against seven baselines across six visual reasoning benchmarks demonstrate the superior attribution "
-[01.01.2027 14:36] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:36] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:37] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:37] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:37] Failed to download and parse paper https://huggingface.co/papers/2609.37656: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:37] Downloading and parsing paper https://huggingface.co/papers/2612.49350.
-[01.01.2027 14:37] Downloading paper 2612.49350 from https://arxiv.org/pdf/2612.49350v1...
-[01.01.2027 14:37] Extracting affiliations from text.
-[01.01.2027 14:37] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+[01.01.2027 21:43] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:43] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:43] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:43] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:44] Failed to download and parse paper https://huggingface.co/papers/2609.37656: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:44] Downloading and parsing paper https://huggingface.co/papers/2612.48539.
+[01.01.2027 21:44] Downloading paper 2612.48539 from https://arxiv.org/pdf/2612.48539v1...
+[01.01.2027 21:44] Extracting affiliations from text.
+[01.01.2027 21:44] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+
+Text:"TECHNICAL REPORT ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction Yingbo Xiao1,2, Zhenyu Li2, Bin Hu3 Liujia Ma2 Zhengwentai Sun2 Mutian Xu1 Yuantao Chen1,2 Jiahao Chang2, Xiaoguang Han1,2, 1GenuX 2The Chinese University of Hong Kong, Shenzhen 3Tsinghua University Equal contribution Corresponding authors Reference DeepSeek-V4.1-Flash 1214 Mistral 5 Flash Held-out RGB w/o Ours w/ Ours w/o Ours w/ Ours PSNR D@5 cm 16.41 dB 75.1% 17.51 dB 87.5% 13.93 dB 64.2% 16.99 dB 85.7% Figure 1 Scene reconstruction with and without ReconViaGen-Agent. Each row shows one room from the same held-out viewpoint. The VLM either codes the whole scene on its own (w/o Ours) or builds it with our aligned objects and coding skill (w/ Ours). Scores are computed on all held-out views and averaged over the three rooms. D@5 cm is the percentage of pixels with depth error within 5 cm. Abstract Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects are difficult to express in code and take many render-and-compare edits to approximate. We argue that such objects should be generated by dedicated 3D model, so that the VLM can focus on the room structure, objects with moving parts, materials and lighting. Based on this insight, we introduce ReconViaGen-Agent, framework that improves the scene reconstruction capability of open-weight VLMs without changing their weights. To learn accurate object placement in real scenes, we construct ReconSceneNet, which pairs real RGB-D observations with complete meshes and geometrically verified poses for 61,062 object instances from over 1,000 indoor scenes. We use it to fine-tune the pose branch of ReconViaGen-Occ, an object model that generates posed meshes from RGB-D views "
+[01.01.2027 21:44] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:44] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:44] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:44] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:44] Failed to download and parse paper https://huggingface.co/papers/2612.48539: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:44] Downloading and parsing paper https://huggingface.co/papers/2612.49350.
+[01.01.2027 21:44] Downloading paper 2612.49350 from https://arxiv.org/pdf/2612.49350v1...
+[01.01.2027 21:44] Extracting affiliations from text.
+[01.01.2027 21:44] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
 
 Text:"PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning Yiming Ma1 , Vicky Goh1,2 , Sebastien Ourselin1 and Michela Antonelli1 1School of Biomedical Engineering & Imaging Sciences, Kings College London, United Kingdom 2Department of Radiology, Guys and St Thomas NHS Foundation Trust, United Kingdom {yiming.2.ma, vicky.goh, sebastien.ourselin, michela.antonelli}@kcl.ac.uk CT X-ray DINOv3s multi-crop recipe makes its continued self-supervised learning (SSL) costly on highresolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs masked global view with an overlapping full-context view, reusing one grid of teacher patch targets for both. In the masked view, the student encodes only visible patches, and lightweight predictor estimates prototype distributions for masked patches. In the full-context view, the student matches patch predictions to teacher targets interpolated at corresponding grid locations. Under frozen probing, PAVE significantly outperforms the DINOv3 recipe on all four single-modality benchmarks spanning MRI, CT, ultrasound, and chest X-ray, cutting peak GPU memory by 60% and step time by 22% at 768768. For joint multi-modal adaptation, PAVEMoE mitigates cross-modal interference by progressively shifting expert routing from modality identity to token content. Cross-modal anatomical correspondence emerges from within-modality SSL losses alone: deep-layer CT routing profiles most closely match their MRI counterparts for 8 of 11 AMOS22 abdominal structures. Trained jointly on 65 datasets, one PAVE-MoE encoder surpasses four modality-specific PAVE encoders with 47.5% fewer parameters in total, and significantly outperforms the DINOv3 recipe on seven of eight benchmarks, including all six segmentation tasks. Our code is available at https://github.com/Yiming-M/PAVE. DINOv2 [Oquab et al., 2024] and DINOv3 [Simeoni et al., 2025] learn general-p"
-[01.01.2027 14:37] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:37] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:37] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:37] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:38] Failed to download and parse paper https://huggingface.co/papers/2612.49350: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:38] Downloading and parsing paper https://huggingface.co/papers/2612.49429.
-[01.01.2027 14:38] Downloading paper 2612.49429 from https://arxiv.org/pdf/2612.49429v1...
-[01.01.2027 14:38] Extracting affiliations from text.
-[01.01.2027 14:38] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+[01.01.2027 21:44] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:44] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:44] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:44] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:45] Failed to download and parse paper https://huggingface.co/papers/2612.49350: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:45] Downloading and parsing paper https://huggingface.co/papers/2612.49429.
+[01.01.2027 21:45] Downloading paper 2612.49429 from https://arxiv.org/pdf/2612.49429v1...
+[01.01.2027 21:45] Extracting affiliations from text.
+[01.01.2027 21:45] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
 
 Text:"Serbian Parliament 20132022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter Dejan ˇCugalj cawnai.com AbstractWe present set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 201308-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used together. The text is the official stenographic record, or the text of ParlaMint for days whose record is not on the site of the Assembly. Text and sound are paired by the date of the sitting and aligned with the CAWN Etalon Aligner (ECA), which uses no trained model and no GPU; every word and every letter has start and an end. whole day is laid on its sound first, and day goes on only if at least 95% of its words outside voting find place. We describe what was left out and why: 283.2 hours, of which the largest part is the speech of the chair, whose formulaic sentences in the record often differ from what was said. We report the checks that were run on the published set, the corrections of speaker data, and the limits of the set. Index Termsspeech corpus, parliamentary speech, forced alignment, Serbian, speech recognition I. INTRODUCTION Parliaments publish two things that fit each other unusually well: recordings of long, clear speech and careful written record of what was said. The ParlaMint project [1], [2] turned the records of many European parliaments into comparable corpora with rich data about speakers, and the ParlaSpeech collection [3], [4] added the sound. For Serbian, ParlaSpeechRS 1.0 [5] offers 896 hours from 309 sitting days between 2013-07-09 and 2022-02-14; its authors report that only about 1,000 of almost 4,500 audio files had been processed at the time [3]. This paper describes set that fills the remaining days of the same period. It was built in different way: the recording and the text are paired by the date "
-[01.01.2027 14:38] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:38] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:38] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:38] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:38] Failed to download and parse paper https://huggingface.co/papers/2612.49429: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:38] Enriching papers with extra data.
-[01.01.2027 14:38] ********************************************************************************
-[01.01.2027 14:38] Abstract 0. Abstract A test-time self-improvement framework uses video generation and understanding from world-action models to imagine and select successful future videos for finetuning, improving robotic action generalization to unseen tasks without extra action demonstrations.  Generated by deepseek-ai/DeepS...
-[01.01.2027 14:38] ********************************************************************************
-[01.01.2027 14:38] Abstract 1. Abstract A new execution-based benchmark evaluates whether large language models can reconstruct complete live applications from scratch via black-box interaction, revealing that current frontier models fall short of near-complete reconstruction.  Generated by deepseek-ai/DeepSeek-V4.1-Flash Coding ...
-[01.01.2027 14:38] ********************************************************************************
-[01.01.2027 14:38] Abstract 2. Abstract  Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower r...
-[01.01.2027 14:38] ********************************************************************************
-[01.01.2027 14:38] Abstract 3. Abstract A historical regularization method that randomly resamples masks per denoising step and applies unbiased dropout to historical values improves long-horizon autoregressive video generation by making models robust to incomplete history and enabling faster inference.  Generated by deepseek-ai/...
-[01.01.2027 14:38] ********************************************************************************
-[01.01.2027 14:38] Abstract 4. Abstract UniPR expresses omni-modal content as a shared executable program with declarative and realization layers, enabling training-free understanding and generation to remain semantically aligned across modalities, turns, inputs, and time.  Generated by deepseek-ai/DeepSeek-V4.1-Flash Multimodal ...
-[01.01.2027 14:38] ********************************************************************************
-[01.01.2027 14:38] Abstract 5. Abstract RoboITT improves vision-language-action policies by replaying failed trials with proactive and reactive takeovers, training on masked action and defect segments to increase success in simulated and physical tasks.  Generated by deepseek-ai/DeepSeek-V4.1-Flash A failed trial reveals where a ...
-[01.01.2027 14:38] ********************************************************************************
-[01.01.2027 14:38] Abstract 6. Abstract Dataset distillation can reduce training costs but only partially replaces full datasets, while distilled data rank hyperparameters more reliably than architectures, motivating a testbed and evaluation protocol that report consistency alongside accuracy.  Generated by deepseek-ai/DeepSeek-V...
-[01.01.2027 14:38] ********************************************************************************
-[01.01.2027 14:38] Abstract 7. Abstract HiBlock learns to select block sizes through hierarchical policy optimization with Group Relative Policy Optimization, improving diffusion large language models’ cross-domain generalization.  Generated by deepseek-ai/DeepSeek-V4.1-Flash Recent advances in diffusion large language models (dL...
-[01.01.2027 14:38] ********************************************************************************
-[01.01.2027 14:38] Abstract 8. Abstract An LLM-guided framework discovers classical-operator segmentation algorithms that match or outperform deep networks on medical images while being transparent and lightweight.  Generated by deepseek-ai/DeepSeek-V4.1-Flash Deep neural networks have dominated medical image segmentation for a d...
-[01.01.2027 14:38] ********************************************************************************
-[01.01.2027 14:38] Abstract 9. Abstract  Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correc...
-[01.01.2027 14:38] ********************************************************************************
-[01.01.2027 14:38] Abstract 10. Abstract VTrace is a multimodal token-attribution framework that traces all forward reasoning paths and calibrates image-text attribution scores to more faithfully rank input tokens in large vision-language models.  Generated by deepseek-ai/DeepSeek-V4.1-Flash Large vision-language models (LVLMs) ex...
-[01.01.2027 14:38] ********************************************************************************
-[01.01.2027 14:38] Abstract 11. Abstract  DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view...
-[01.01.2027 14:38] ********************************************************************************
-[01.01.2027 14:38] Abstract 12. Abstract  We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns...
-[01.01.2027 14:38] Read previous papers.
-[01.01.2027 14:38] Generating reviews via LLM API.
-[01.01.2027 14:38] Querying the API.
-[01.01.2027 14:38] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+[01.01.2027 21:45] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:45] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:45] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:45] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:45] Failed to download and parse paper https://huggingface.co/papers/2612.49429: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:45] Downloading and parsing paper https://huggingface.co/papers/2612.41929.
+[01.01.2027 21:45] Downloading paper 2612.41929 from https://arxiv.org/pdf/2612.41929v1...
+[01.01.2027 21:45] Extracting affiliations from text.
+[01.01.2027 21:45] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+
+Text:"ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting Xu Wang1, Haojie Chen1, Lingzhuo Liu1, Qiudan Zhang1, Yun Zhang2 1Guangdong Provincial Key Laboratory of Visual Media and Multidimensional Intelligence, CSSE, Shenzhen University 2School of Electronics and Communication Engineering, Sun Yat-sen University wangxu@szu.edu.cn, 2510103007@mails.szu.edu.cn, karrie019@qq.com, qiudanzhang@szu.edu.cn, zhangyun2@mail.sysu.edu.cn "
+[01.01.2027 21:45] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:45] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:45] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:45] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:46] Failed to download and parse paper https://huggingface.co/papers/2612.41929: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:46] Downloading and parsing paper https://huggingface.co/papers/2612.48018.
+[01.01.2027 21:46] Downloading paper 2612.48018 from https://arxiv.org/pdf/2612.48018v1...
+[01.01.2027 21:46] Extracting affiliations from text.
+[01.01.2027 21:46] github request. Model: openai/gpt-4o-mini. Prompt: I give you a contaminated text with start of ML paper. Extract all authors affiliations as a single institute, firm, company, etc. Return items as a Python plain list only with affiliations. Do not provide commentaries. If there are no affiliations return empty list.
+
+Text:"Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs Arya Fayyazi 1 Saeid Shokoufa 1 Seyedarmin Azizi 1 Erfan Baghaei Potraghloo 1 Mehdi Kamal 1 Massoud Pedram 1 Figure 1. Inhibiting what cue retrieved reduces interference from outdated values, without training. Base is the unmodified model. (a) Top: when people retrieve memory, prefrontal control (green) suppresses the pattern of competing memories in visual cortex (purple; locations from Wimber et al., 2015). They later recall practiced items better, and competing items worse, than items of unpracticed categories (Anderson et al., 1994). Bottom: the same principle in the language model Qwen2.5-7B. The text lists 24 values of key, one after the other (dots); only the last is current. Arcs show how strongly each mention of the key makes the model look back at earlier values. Bars show the trace, the total of these looks for each value; RII lowers later attention in proportion to it. Averages over 128 keys. (b) Attention to each of the 24 values of key just before the answer. Each row is one of 128 test queries. The base model looks at the first value; with RII it looks at the latest. Below: which value the most likely next token begins, in probe that asks for one key at time (Section 7) (n = 120, Appendix B). (c) Accuracy on PI-LLM, test in which 46 keys are updated 24 times each and the model must report the latest value of every key, for fourteen models. is the gain; grey values are not significant  (Table 1)  . RII is not recommended for this model, according to check that is run before use (Section 7). "
+[01.01.2027 21:46] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:46] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:46] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:46] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:46] Failed to download and parse paper https://huggingface.co/papers/2612.48018: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:46] Enriching papers with extra data.
+[01.01.2027 21:46] ********************************************************************************
+[01.01.2027 21:46] Abstract 0. Abstract A test-time self-improvement framework uses video generation and understanding from world-action models to imagine and select successful future videos for finetuning, improving robotic action generalization to unseen tasks without extra action demonstrations.  Generated by deepseek-ai/DeepS...
+[01.01.2027 21:46] ********************************************************************************
+[01.01.2027 21:46] Abstract 1. Abstract A new execution-based benchmark evaluates whether large language models can reconstruct complete live applications from scratch via black-box interaction, revealing that current frontier models fall short of near-complete reconstruction.  Generated by deepseek-ai/DeepSeek-V4.1-Flash Coding ...
+[01.01.2027 21:46] ********************************************************************************
+[01.01.2027 21:46] Abstract 2. Abstract  Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower r...
+[01.01.2027 21:46] ********************************************************************************
+[01.01.2027 21:46] Abstract 3. Abstract  While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimiz...
+[01.01.2027 21:46] ********************************************************************************
+[01.01.2027 21:46] Abstract 4. Abstract A historical regularization method that randomly resamples masks per denoising step and applies unbiased dropout to historical values improves long-horizon autoregressive video generation by making models robust to incomplete history and enabling faster inference.  Generated by deepseek-ai/...
+[01.01.2027 21:46] ********************************************************************************
+[01.01.2027 21:46] Abstract 5. Abstract UniPR expresses omni-modal content as a shared executable program with declarative and realization layers, enabling training-free understanding and generation to remain semantically aligned across modalities, turns, inputs, and time.  Generated by deepseek-ai/DeepSeek-V4.1-Flash Multimodal ...
+[01.01.2027 21:46] ********************************************************************************
+[01.01.2027 21:46] Abstract 6. Abstract  Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identif...
+[01.01.2027 21:46] ********************************************************************************
+[01.01.2027 21:46] Abstract 7. Abstract RoboITT improves vision-language-action policies by replaying failed trials with proactive and reactive takeovers, training on masked action and defect segments to increase success in simulated and physical tasks.  Generated by deepseek-ai/DeepSeek-V4.1-Flash A failed trial reveals where a ...
+[01.01.2027 21:46] ********************************************************************************
+[01.01.2027 21:46] Abstract 8. Abstract HiBlock learns to select block sizes through hierarchical policy optimization with Group Relative Policy Optimization, improving diffusion large language models’ cross-domain generalization.  Generated by deepseek-ai/DeepSeek-V4.1-Flash Recent advances in diffusion large language models (dL...
+[01.01.2027 21:46] ********************************************************************************
+[01.01.2027 21:46] Abstract 9. Abstract  Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correc...
+[01.01.2027 21:46] ********************************************************************************
+[01.01.2027 21:46] Abstract 10. Abstract Dataset distillation can reduce training costs but only partially replaces full datasets, while distilled data rank hyperparameters more reliably than architectures, motivating a testbed and evaluation protocol that report consistency alongside accuracy.  Generated by deepseek-ai/DeepSeek-V...
+[01.01.2027 21:46] ********************************************************************************
+[01.01.2027 21:46] Abstract 11. Abstract  The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabiliti...
+[01.01.2027 21:46] ********************************************************************************
+[01.01.2027 21:46] Abstract 12. Abstract An LLM-guided framework discovers classical-operator segmentation algorithms that match or outperform deep networks on medical images while being transparent and lightweight.  Generated by deepseek-ai/DeepSeek-V4.1-Flash Deep neural networks have dominated medical image segmentation for a d...
+[01.01.2027 21:46] ********************************************************************************
+[01.01.2027 21:46] Abstract 13. Abstract VTrace is a multimodal token-attribution framework that traces all forward reasoning paths and calibrates image-text attribution scores to more faithfully rank input tokens in large vision-language models.  Generated by deepseek-ai/DeepSeek-V4.1-Flash Large vision-language models (LVLMs) ex...
+[01.01.2027 21:46] ********************************************************************************
+[01.01.2027 21:46] Abstract 14. Abstract A framework improves open-weight vision-language models' indoor scene reconstruction by using a dedicated 3D object model for posed meshes and a coding agent for the remaining scene elements, yielding better rendering and depth accuracy.  Generated by deepseek-ai/DeepSeek-V4.1-Flash Coding ...
+[01.01.2027 21:46] ********************************************************************************
+[01.01.2027 21:46] Abstract 15. Abstract  DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view...
+[01.01.2027 21:46] ********************************************************************************
+[01.01.2027 21:46] Abstract 16. Abstract  We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns...
+[01.01.2027 21:46] ********************************************************************************
+[01.01.2027 21:46] Abstract 17. Abstract  Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field construction, whereas generic v...
+[01.01.2027 21:46] ********************************************************************************
+[01.01.2027 21:46] Abstract 18. Abstract  When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppresses the c...
+[01.01.2027 21:46] Read previous papers.
+[01.01.2027 21:46] Generating reviews via LLM API.
+[01.01.2027 21:46] Querying the API.
+[01.01.2027 21:46] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
 
 Abstract A test-time self-improvement framework uses video generation and understanding from world-action models to imagine and select successful future videos for finetuning, improving robotic action generalization to unseen tasks without extra action demonstrations.  Generated by deepseek-ai/DeepSeek-V4.1-Flash We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajectories for unseen tasks and uses video understanding to evaluate and select successful rollouts. These selected videos are then incorporated into test-time finetuning, without requiring additional action demonstrations or physical interactions. Extensive experiments in simulation and real-world Franka manipulation demonstrate that DreamOne substantially improves generalization to unseen tasks while preserving existing capabilities, with further gains from iterative self-improvement. We further show that video-only training exhibits favorable scaling behavior and enables efficient adaptation without action labels, suggesting a promising direction for training general multimodal models beyond WAMs.
-[01.01.2027 14:38] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:38] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:38] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:38] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:39] Error getting data: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:39] Querying the API.
-[01.01.2027 14:39] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+[01.01.2027 21:46] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:46] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:46] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:47] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:47] Error getting data: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:47] Querying the API.
+[01.01.2027 21:47] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
 
 Abstract A new execution-based benchmark evaluates whether large language models can reconstruct complete live applications from scratch via black-box interaction, revealing that current frontier models fall short of near-complete reconstruction.  Generated by deepseek-ai/DeepSeek-V4.1-Flash Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for shortcut solutions that pass evaluation. To address these limitations, we introduce webProgramBench, the first execution-based benchmark for evaluating whether LLMs can reconstruct real-world live applications from scratch through black-box interaction. webProgramBench requires agents to actively explore a live reference application and reconstruct its behavior in a deployable implementation, without access to its source code. To evaluate task performance, we introduce a novel cross-layer protocol that jointly verifies interface, service, and persistence behavior, preventing frontend-only mocks from passing. The benchmark comprises 40 real-world applications spanning six domains, with reference implementations totaling 18,510,582 lines of code. To scale this evaluation, our fully automated pipeline generates 14,302 verified executable tests with 526,229 assertions. Our experiments across five leading LLMs show that frontier LLMs remain far from complete real-world application reconstruction. None of the five models reaches the 95% test pass rate required for near-complete reconstruction on any application. Together, these results establish webProgramBench as a rigorous benchmark for measuring LLM capabilities in autonomous, closed-loop software engineering.
-[01.01.2027 14:39] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:39] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:39] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:39] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:39] Error getting data: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:39] Querying the API.
-[01.01.2027 14:39] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+[01.01.2027 21:47] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:47] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:47] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:47] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:47] Error getting data: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:47] Querying the API.
+[01.01.2027 21:47] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
 
 Abstract  Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing hierarchical RUAs still face instruction mismatch, frequent and costly VLM verification, and poor failure recovery in novel scenes. To address these issues, we present Reflex-RUA, an efficient hierarchical RUA built on three core designs. First, a fast-slow mixture-of-policies routes routine manipulation to ReflexWAM, a world-action model trained on 1.56M fine-grained subtasks, and switches to a slow VLM-driven 3D-grounded branch for error recovery, stalls, and precision-critical steps. Second, a learnable wrapper of two lightweight VLMs reduces VLM overhead during execution: an advisor supplies in-distribution subtask phrasing to prevent costly retries, while a fast judge monitors execution on the fly and wakes System 2 only when needed. Third, offline recursive co-evolution improves the system iteratively: an external agent diagnoses failures to refine harness strategies and its own diagnosis process, while data flywheels retrain both wrapper models from closed-loop rollouts. Our framework offers two modes: in Reflex-RUA-Turbo, System 2 decides when to use each branch for peak accuracy, whereas Reflex-RUA-Flash defaults to the fast branch and turns to the slow branch only upon execution errors, failures, or stalls. On RoboDojo, Reflex-RUA-Turbo achieves 80.1% success and an 83.5 progress score across all five dimensions, cutting API cost by 86.9% over RoboProbe and by 31.9% over HexaShell. Reflex-RUA-Flash reaches 71.5% success and a 77.6 progress score while cutting API cost by 69.7% and runtime by 31.6% compared to HexaShell.
-[01.01.2027 14:39] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:39] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:39] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:39] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:40] Error getting data: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:40] Querying the API.
-[01.01.2027 14:40] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+[01.01.2027 21:47] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:47] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:47] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:48] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:48] Error getting data: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:48] Querying the API.
+[01.01.2027 21:48] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+
+Abstract  While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraints of AI agents. As an initial step toward realizing this paradigm in existing human-oriented environments, we introduce MetaEnv, an experience-guided framework that uses shared human-centered conventions to motivate experience transfer across environments. MetaEnv draws on adaptation experience at two complementary levels: it distills general principles reflecting differences between agents and humans in their capabilities and constraints, and retrieves environment-specific experiences based on similarity to the target environment, combining experience with local exploration to construct environment-specific adapters. Theoretically, we analyze the gain from experience transfer and the expressiveness of MetaEnv adapters. We evaluate MetaEnv across a diverse set of benchmarks spanning various real-world scenarios. Compared with a range of baselines, MetaEnv consistently achieves state-of-the-art performance.
+[01.01.2027 21:48] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:48] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:48] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:48] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:48] Error getting data: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:48] Querying the API.
+[01.01.2027 21:48] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
 
 Abstract A historical regularization method that randomly resamples masks per denoising step and applies unbiased dropout to historical values improves long-horizon autoregressive video generation by making models robust to incomplete history and enabling faster inference.  Generated by deepseek-ai/DeepSeek-V4.1-Flash Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \ours{}, a simple historical regularization method for long-horizon video generation. Directly dropping a fixed subset of historical key-value (KV) tokens during training fails in practice: keeping the mask fixed across denoising steps permanently excludes the same historical tokens, while removing keys alters the softmax denominator and biases attention weights. To overcome both issues,  resamples random masks at each denoising step and replaces KV dropping with unbiased historical value dropout. It keeps all keys intact in the softmax to preserve original attention weights while applying standard inverted dropout exclusively to historical values, thereby preserving the expected attention output. Furthermore, we find that a model trained this way becomes naturally robust to incomplete history, allowing us to directly drop historical KV tokens at inference to both accelerate generation and further boost performance. Across Self Forcing, Causal Forcing, and LongLive,  consistently improves visual quality, motion dynamics, and temporal stability at 60- and 240-second horizons, while reducing per-chunk inference latency by 11.1\%.
-[01.01.2027 14:40] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:40] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:40] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:40] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:40] Error getting data: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:40] Querying the API.
-[01.01.2027 14:40] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+[01.01.2027 21:48] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:48] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:48] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:49] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:49] Error getting data: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:49] Querying the API.
+[01.01.2027 21:49] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
 
 Abstract UniPR expresses omni-modal content as a shared executable program with declarative and realization layers, enabling training-free understanding and generation to remain semantically aligned across modalities, turns, inputs, and time.  Generated by deepseek-ai/DeepSeek-V4.1-Flash Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator's learned distribution. To fill the gap, we introduce UniPR, a Unified Programmatic Representation that expresses omni-modal content as one executable program shared by understanding and generation. Its declarative layer specifies facts, entities, relations and timed events, which its realization layer renders in each modality through code. We build a training-free system that decompiles inputs into the program, compiles it into omni-modal outputs and revises it across turns with one pretrained multimodal model. Experiments show that UniPR matches systems with dedicated generative models in semantic quality, achieves stronger synergy than existing unified models and preserves content across modalities, turns, inputs and time. Overall, executable programs serve as a unified representation for omni-modality and make multimodal generation transparent, controllable and editable. The project website is https://Omni-Galaxies.github.io/UniPR
-[01.01.2027 14:40] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:40] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:40] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:40] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:41] Error getting data: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:41] Querying the API.
-[01.01.2027 14:41] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+[01.01.2027 21:49] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:49] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:49] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:49] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:49] Error getting data: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:49] Querying the API.
+[01.01.2027 21:49] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+
+Abstract  Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ablation specifications from papers, recovering the baselines and protocols that ablation sections leave out, and synthesizes reasoning traces with an audit loop: a generator that sees only the task input drafts an answer, and an auditor that sees the full paper critiques it. We train Qwen-3-8B on these traces with SFT and then GRPO with task-specific rewards, yielding ABForge-8B. To evaluate both tasks, we introduce Ablation-Eval, a benchmark of 1,000 expert-annotated instances with target-specific rubrics. On a 200-instance evaluation subset, ABForge-8B improves objective identification from 45.8 to 59.2 and experiment synthesis from 51.8 to 67.8, outperforming all evaluated open-source models released before it, including much larger ones. It also improves over the base model on the external AbGen and AblationBench benchmarks. Removing the audit loop lowers experiment synthesis by 10.3 points. These results point to paper-grounded post-training as a path toward LLMs that design reliable experiments.
+[01.01.2027 21:49] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:49] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:49] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:50] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:50] Error getting data: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:50] Querying the API.
+[01.01.2027 21:50] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
 
 Abstract RoboITT improves vision-language-action policies by replaying failed trials with proactive and reactive takeovers, training on masked action and defect segments to increase success in simulated and physical tasks.  Generated by deepseek-ai/DeepSeek-V4.1-Flash A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask replayed actions and local defects, train on the remaining segments alongside demonstrations and earlier corrections, and repeat with the updated policy. Across 50 RoboTwin 2.0 tasks, two rounds raise π_{0.5} success from 70.68% to 83.28% on Clean and from 43.74% to 57.14% on Random. On five physical tasks, average success rises from 14% to 67% in Round 1 and 84% in Round 2.
-[01.01.2027 14:41] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:41] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:41] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:41] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:41] Error getting data: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:41] Querying the API.
-[01.01.2027 14:41] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
-
-Abstract Dataset distillation can reduce training costs but only partially replaces full datasets, while distilled data rank hyperparameters more reliably than architectures, motivating a testbed and evaluation protocol that report consistency alongside accuracy.  Generated by deepseek-ai/DeepSeek-V4.1-Flash Dataset Distillation (DD) condenses large datasets into compact synthetic ones, promising comparable performance at a fraction of the training cost. This would make hyperparameter optimization and neural architecture search feasible even for increasingly large foundation models. Recent DD methods report impressive accuracy, but does dataset distillation truly deliver on its promises? We argue that accuracy alone is insufficient. Equally crucial is consistency, the extent to which distilled data rank hyperparameters or architectures as the full dataset does. To study this, we introduce the Dataset Distillation Testbed (DataDistillBed), which spans 13 DD methods, five datasets up to ImageNet-1K, and diverse hyperparameter configurations and convolutional architectures. Our results show that DD delivers on its promises only in part. At matched training budgets, distilled data do not yet replace the full dataset. As proxies for search, however, they rank training hyperparameters largely as the full dataset does (median Spearman correlation 0.83 at 50 images per class), though architectures less faithfully (0.52). Case studies that use DD to retrace the design of ConvNeXt and EfficientNet show its practicality and limitations. We further analyze how consistency relates to accuracy, compression ratio, training cost, and individual hyperparameters. Building on these findings, we design a search strategy that uses distilled data as a cheap first stage and matches the strongest full-data baselines at about half of the simulated search-stage cost. Because accuracy depends strongly on training hyperparameters, we also propose an evaluation protocol that compares DD methods under shared, randomly drawn training configurations and reports consistency alongside accuracy. We hope that the release of DataDistillBed will catalyze more rigorous, reproducible, and practically effective DD methods.
-[01.01.2027 14:41] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:41] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:41] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:41] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:42] Error getting data: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:42] Querying the API.
-[01.01.2027 14:42] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+[01.01.2027 21:50] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:50] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:50] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:50] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:50] Error getting data: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:50] Querying the API.
+[01.01.2027 21:50] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
 
 Abstract HiBlock learns to select block sizes through hierarchical policy optimization with Group Relative Policy Optimization, improving diffusion large language models’ cross-domain generalization.  Generated by deepseek-ai/DeepSeek-V4.1-Flash Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different domains naturally favour different block size strategies and no single size performs best across all domains. Recent adaptive block-size methods attempt to address this by adding heuristic rules that extend block boundaries to certain predefined tokens or newline characters. However, these methods rely on external rules and prompt-specific cues, thereby not enabling dLLMs to explicitly learn adaptive block-size selection ability for cross-domain generalisation. To address this, we propose HiBlock, a Hierarchical Block-size policy learning framework via Group Relative Policy Optimization (GRPO). HiBlock comprises a high-level policy that selects a block-size action and a low-level policy that generates the response under the selected block size, transforming block size from a predefined hyperparameter into a learnable action. During post-training, HiBlock explores diverse block-size actions across GRPO rollouts, while during inference, the learnt policy selects a block size for each input task before response generation. Experiments on 13 benchmarks show its effectiveness in dLLM cross-domain generalisation.
-[01.01.2027 14:42] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:42] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:42] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:42] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:42] Error getting data: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:42] Querying the API.
-[01.01.2027 14:42] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
-
-Abstract An LLM-guided framework discovers classical-operator segmentation algorithms that match or outperform deep networks on medical images while being transparent and lightweight.  Generated by deepseek-ai/DeepSeek-V4.1-Flash Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorithms from classical operators. Our contributions are threefold. (1) Segmentation as Algorithm Search: We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions, and adjusts boundaries with classical operators. (2) LLM-Guided Refinement: We design an iterative process that locates which of these three stages fails, and guides the LLM to revise its operators and formulas, while the coefficients are fitted by numerical optimization. (3) Complexity-Regularized Selection: We introduce an objective that balances accuracy against algorithm complexity, measured by the magnitude of its coefficients, and suppresses the formula terms whose accuracy gain cannot outweigh the complexity they add. At inference, the resulting algorithms require neither neural networks nor LLM calls. Remarkably, ReClassic matches or exceeds seven deep networks in Dice on ultrasound, microscopy, and laparoscopic images, while running at 15 to 32 ms per image on a single CPU thread. With one to five annotated images, it surpasses all seven networks on every dataset, and achieves the highest average Dice among all methods. These results suggest that, in the LLM era, classical operators can return as an accurate, transparent, and lightweight solution for medical image segmentation.
-[01.01.2027 14:42] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:42] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:42] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:42] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:43] Error getting data: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:43] Querying the API.
-[01.01.2027 14:43] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+[01.01.2027 21:50] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:50] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:51] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:51] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:51] Error getting data: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:51] Querying the API.
+[01.01.2027 21:51] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
 
 Abstract  Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reveal which source the model used. We formalize hybrid causal discovery as graph recovery from semantic information, numerical evidence, or both. To measure the contribution of each source, we introduce CausalMix, a simulation and evaluation suite that lets us vary one source while holding the other fixed.   We benchmark seven LLMs on 31 causal graphs. Adding samples to metadata raises GPT-6-Astra's mean directed-edge F_1 from 53.32% to 62.63%, above the 59.48% achieved by GIES, the strongest data-only method evaluated on every graph. On the 21 graphs where both methods use the same full sample budget, GPT-6-Astra trails GIES with metadata alone (59.18% versus 69.61%) but outperforms it with samples (74.65%). GPT-6-Astra leads on small graphs and rivals classical methods on mid-sized graphs. Its accuracy drops sharply on large graphs, where only one of 11 full-budget prompts fits its context window.   To understand how GPT-6-Astra uses numerical evidence, we examine its predictions when labels are hidden or misleading. With anonymous labels, interventional samples help GPT-6-Astra distinguish cause from effect. When we change causal relationships but keep variable names fixed, GPT-6-Astra rejects most obsolete edges yet recovers only 52.13% of new edges. These findings motivate four open problems in building models that can reason over large datasets and recognize when numerical evidence warrants revising prior knowledge.
-[01.01.2027 14:43] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:43] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:43] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:43] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:43] Error getting data: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:43] Querying the API.
-[01.01.2027 14:43] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+[01.01.2027 21:51] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:51] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:51] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:51] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:51] Error getting data: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:51] Querying the API.
+[01.01.2027 21:51] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+
+Abstract Dataset distillation can reduce training costs but only partially replaces full datasets, while distilled data rank hyperparameters more reliably than architectures, motivating a testbed and evaluation protocol that report consistency alongside accuracy.  Generated by deepseek-ai/DeepSeek-V4.1-Flash Dataset Distillation (DD) condenses large datasets into compact synthetic ones, promising comparable performance at a fraction of the training cost. This would make hyperparameter optimization and neural architecture search feasible even for increasingly large foundation models. Recent DD methods report impressive accuracy, but does dataset distillation truly deliver on its promises? We argue that accuracy alone is insufficient. Equally crucial is consistency, the extent to which distilled data rank hyperparameters or architectures as the full dataset does. To study this, we introduce the Dataset Distillation Testbed (DataDistillBed), which spans 13 DD methods, five datasets up to ImageNet-1K, and diverse hyperparameter configurations and convolutional architectures. Our results show that DD delivers on its promises only in part. At matched training budgets, distilled data do not yet replace the full dataset. As proxies for search, however, they rank training hyperparameters largely as the full dataset does (median Spearman correlation 0.83 at 50 images per class), though architectures less faithfully (0.52). Case studies that use DD to retrace the design of ConvNeXt and EfficientNet show its practicality and limitations. We further analyze how consistency relates to accuracy, compression ratio, training cost, and individual hyperparameters. Building on these findings, we design a search strategy that uses distilled data as a cheap first stage and matches the strongest full-data baselines at about half of the simulated search-stage cost. Because accuracy depends strongly on training hyperparameters, we also propose an evaluation protocol that compares DD methods under shared, randomly drawn training configurations and reports consistency alongside accuracy. We hope that the release of DataDistillBed will catalyze more rigorous, reproducible, and practically effective DD methods.
+[01.01.2027 21:51] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:51] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:52] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:52] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:52] Error getting data: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:52] Querying the API.
+[01.01.2027 21:52] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+
+Abstract  The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT). Building upon the AVmixup algorithm, the proposed ARM-FAT method integrates a clean data representation loss and a robustness representation loss with an AVmixup loss term that is dynamically scaled by an adaptive coefficient based on cosine similarity. To validate its efficacy, ARM-FAT is extensively evaluated against state-of-the-art adversarial training methods across multiple datasets (MNIST, Fashion-MNIST, CIFAR-10, CIFAR-100), various deep learning architectures, diverse aggregation algorithms (FedAvg, FedProx), and varying client densities under both IID and non-IID settings. The experimental results demonstrate that ARM-FAT systematically outperforms or remains highly competitive with existing defense baselines against a wide spectrum of adversarial attacks. Ultimately, ARM-FAT presents a highly scalable and robust defense framework, ensuring the reliability of FL systems in real-world scenarios. The official implementation of ARM-FAT is available at https://github.com/Skyress1/ARM-FAT.
+[01.01.2027 21:52] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:52] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:52] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:52] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:52] Error getting data: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:52] Querying the API.
+[01.01.2027 21:52] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+
+Abstract An LLM-guided framework discovers classical-operator segmentation algorithms that match or outperform deep networks on medical images while being transparent and lightweight.  Generated by deepseek-ai/DeepSeek-V4.1-Flash Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorithms from classical operators. Our contributions are threefold. (1) Segmentation as Algorithm Search: We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions, and adjusts boundaries with classical operators. (2) LLM-Guided Refinement: We design an iterative process that locates which of these three stages fails, and guides the LLM to revise its operators and formulas, while the coefficients are fitted by numerical optimization. (3) Complexity-Regularized Selection: We introduce an objective that balances accuracy against algorithm complexity, measured by the magnitude of its coefficients, and suppresses the formula terms whose accuracy gain cannot outweigh the complexity they add. At inference, the resulting algorithms require neither neural networks nor LLM calls. Remarkably, ReClassic matches or exceeds seven deep networks in Dice on ultrasound, microscopy, and laparoscopic images, while running at 15 to 32 ms per image on a single CPU thread. With one to five annotated images, it surpasses all seven networks on every dataset, and achieves the highest average Dice among all methods. These results suggest that, in the LLM era, classical operators can return as an accurate, transparent, and lightweight solution for medical image segmentation.
+[01.01.2027 21:52] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:52] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:53] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:53] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:53] Error getting data: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:53] Querying the API.
+[01.01.2027 21:53] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
 
 Abstract VTrace is a multimodal token-attribution framework that traces all forward reasoning paths and calibrates image-text attribution scores to more faithfully rank input tokens in large vision-language models.  Generated by deepseek-ai/DeepSeek-V4.1-Flash Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribution explains an LVLM's response by assigning scores that rank image and prompt tokens by how much the model relies on them, such that removing higher-ranked tokens causes the likelihood of the generated response to drop more rapidly. However, existing token-attribution methods have been developed mainly for text-based language models, and our empirical study reveals two challenges when complex multimodal sources are involved. First, the joint image-text attribution can underrepresent visual evidence relative to text, obscuring the image regions supporting the response. Second, visual evidence may influence the generated response through multiple intermediate reasoning paths, while existing methods trace only a limited subset of these paths, causing important visual contributions to be underestimated. Motivated by these insights, we introduce VTrace, a multimodal token-attribution framework that traces input contributions through intermediate reasoning and calibrates attribution scores across modalities. VTrace constructs pairwise attributions that highlight token-specific contributions and aggregates all forward attribution paths in closed form to account for both direct and indirect contributions. Cross-modal calibration then rescales image and text attribution scores using modality contributions estimated from response-likelihood changes, enabling a unified ranking of input tokens. Evaluations against seven baselines across six visual reasoning benchmarks demonstrate the superior attribution faithfulness. Project page: https://vtrace-attribution.github.io/.
-[01.01.2027 14:43] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:43] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:43] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:43] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:44] Error getting data: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:44] Querying the API.
-[01.01.2027 14:44] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+[01.01.2027 21:53] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:53] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:53] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:53] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:53] Error getting data: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:53] Querying the API.
+[01.01.2027 21:53] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+
+Abstract A framework improves open-weight vision-language models' indoor scene reconstruction by using a dedicated 3D object model for posed meshes and a coding agent for the remaining scene elements, yielding better rendering and depth accuracy.  Generated by deepseek-ai/DeepSeek-V4.1-Flash Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects are difficult to express in code and take many render-and-compare edits to approximate. We argue that such objects should be generated by a dedicated 3D model, so that the VLM can focus on the room structure, objects with moving parts, materials and lighting. Based on this insight, we introduce ReconViaGen-Agent, a framework that improves the scene reconstruction capability of open-weight VLMs without changing their weights. To learn accurate object placement in real scenes, we construct ReconSceneNet, which pairs real RGB-D observations with complete meshes and geometrically verified poses for 61,062 object instances from over 1,000 indoor scenes. We use it to fine-tune the pose branch of ReconViaGen-Occ, an object model that generates posed meshes from RGB-D views and achieves state-of-the-art surface accuracy on SCANnotate++ and ADT Static. Geometric alignment then refines the mesh poses against the input views, and a coding agent builds the rest of the scene around the aligned meshes with per-object error feedback. On ScanNet++ rooms, ReconViaGen-Agent improves the rendering quality and depth accuracy of both DeepSeek-V4.1-Flash and Mistral 5 Flash.
+[01.01.2027 21:53] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:53] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:54] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:54] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:54] Error getting data: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:54] Querying the API.
+[01.01.2027 21:54] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
 
 Abstract  DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view, reusing one grid of teacher patch targets for both. In the masked view, the student encodes only visible patches, and a lightweight predictor estimates prototype distributions for masked patches. In the full-context view, the student matches patch predictions to teacher targets interpolated at corresponding grid locations. Under frozen probing, PAVE significantly outperforms the DINOv3 recipe on all four single-modality benchmarks spanning MRI, CT, ultrasound, and chest X-ray, cutting peak GPU memory by 60% and step time by 22% at 768 times 768. For joint multi-modal adaptation, PAVE-MoE mitigates cross-modal interference by progressively shifting expert routing from modality identity to token content. Cross-modal anatomical correspondence emerges from within-modality SSL losses alone. Deep-layer CT routing profiles most closely match their MRI counterparts for 8 of 11 AMOS22 abdominal structures. Trained jointly on 65 datasets, one PAVE-MoE encoder surpasses four modality-specific PAVE encoders with 47.5% fewer parameters in total, and significantly outperforms the DINOv3 recipe on seven of eight benchmarks, including all six segmentation tasks. Our code is available at https://github.com/Yiming-M/PAVE
-[01.01.2027 14:44] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:44] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:44] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:44] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:44] Error getting data: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:44] Querying the API.
-[01.01.2027 14:44] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+[01.01.2027 21:54] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:54] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:54] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:54] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:54] Error getting data: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:54] Querying the API.
+[01.01.2027 21:54] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
 
 Abstract  We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used together. The text is the official stenographic record, or the text of ParlaMint for days whose record is not on the site of the Assembly. Text and sound are paired by the date of the sitting and aligned with the CAWN Etalon Aligner (ECA), which uses no trained model and no GPU; every word and every letter has a start and an end. A whole day is laid on its sound first, and a day goes on only if at least 95% of its words outside voting find a place. We describe what was left out and why: 283.2 hours, of which the largest part is the speech of the chair, whose formulaic sentences in the record often differ from what was said. We report the checks that were run on the published set, the corrections of speaker data, and the limits of the set.
-[01.01.2027 14:44] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:44] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:44] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:44] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:45] Error getting data: Expecting value: line 1 column 1 (char 0)
-[01.01.2027 14:45] Renaming data file.
-[01.01.2027 14:45] Renaming previous data. hf_papers.json to ./d/2027-01-01.json
-[01.01.2027 14:45] Saving new data file.
-[01.01.2027 14:45] Generating page.
-[01.01.2027 14:45] Renaming previous page.
-[01.01.2027 14:45] Renaming previous data. index.html to ./d/2027-01-01.html
-[01.01.2027 14:45] Writing result.
-[01.01.2027 14:45] Renaming log file.
-[01.01.2027 14:45] Renaming previous data. log.txt to ./logs/2027-01-01_last_log.txt
+[01.01.2027 21:54] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:54] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:55] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:55] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:55] Error getting data: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:55] Querying the API.
+[01.01.2027 21:55] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+
+Abstract  Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field construction, whereas generic vector codecs ignore the 3D structure shared by feature rows. In this paper, we develop ACGaussian, a post-hoc codec that reconstructs a semantic vector for every original Gaussian while leaving the geometry and downstream rendering interface unchanged. Concretely, we design a regional sharing strategy that exploits training-view mask proposals and alpha contributions to identify 3D shared regions. Concurrently, an independent pointwise autoencoder is employed to project source features into a low-dimensional latent space. Afterwards, we develop a semantic- and render-aware rate-distortion optimization to construct a structured dictionary comprising shared bases, assignment indices, and residual codewords for efficient compression. Unlike conventional generic vector codecs, our sharing strategy is constrained by both 3D adjacency and mask proposal support, thereby ensuring semantic consistency. Experiments on 3D-OVS show that our method reduces a lifted 3DGS carrier from 625.9 to 0.8 MB while retaining an mIoU of 86.2, compared with 86.7 for the source field.
+[01.01.2027 21:55] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:55] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:55] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:55] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:55] Error getting data: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:55] Querying the API.
+[01.01.2027 21:55] github request. Model: openai/gpt-4o-mini. Prompt: Read an abstract of the ML paper and return a JSON with fields: 'desc': explanation of the paper in Russian (4 sentences), use correct machine learning terms. 'emoji': emoji that will reflect the theme of an article somehow, only one emoji. 'title': a slogan of a main idea of the article in Russian. Return only JSON and nothing else.
+
+Abstract  When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppresses the competing memories that it brings up. We turn this principle into retrieval-induced inhibition (RII), a change to the attention of a trained model that needs no further training and no labels. Some attention heads look back at what followed the current words when they last appeared. While the model reads, RII records what these heads look at, and then lowers later attention to it. When every key in a list is updated 24 times, accuracy rises from 0.017 to 0.733 for Qwen2.5-7B and from 0.457 to 0.664 for Qwen2.5-72B. On questions about revised facts, RII improves ten of fourteen models, by up to 0.48. The gains extend to paraphrased updates and to benchmarks made by others, and exceed those of published training-free methods. The cost falls on valid facts that resemble the changed ones. A check without labels warns of models in which RII would also inhibit current values. Code: https://github.com/AryaFayyazi/RII.
+[01.01.2027 21:55] GitHub Models ошибка (попытка 1/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:55] GitHub Models ошибка (попытка 2/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:56] GitHub Models ошибка (попытка 3/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:56] GitHub Models ошибка (попытка 4/4): Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:56] Error getting data: Expecting value: line 1 column 1 (char 0)
+[01.01.2027 21:56] Renaming data file.
+[01.01.2027 21:56] Renaming previous data. hf_papers.json to ./d/2027-01-01.json
+[01.01.2027 21:56] Saving new data file.
+[01.01.2027 21:56] Generating page.
+[01.01.2027 21:56] Renaming previous page.
+[01.01.2027 21:56] Renaming previous data. index.html to ./d/2027-01-01.html
+[01.01.2027 21:56] Writing result.
+[01.01.2027 21:56] Renaming log file.
+[01.01.2027 21:56] Renaming previous data. log.txt to ./logs/2027-01-01_last_log.txt
